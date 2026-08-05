@@ -1,1 +1,1 @@
-# agentic-ai-course
+# Assets for the agentic AI course
